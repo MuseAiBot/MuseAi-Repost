@@ -1,3 +1,13 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Repost&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Repost banner" />
+# MuseAi-Repost
+> Muse AI Repost — a static site relaying one exact post from a named source to its destination, live URL kept as proof.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+---
+
 # Muse AI Repost
 
 A static visual relay site for moving one exact post from a named source to a named destination—and keeping the live URL as the receipt.
