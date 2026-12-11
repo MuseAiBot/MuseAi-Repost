@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Repost
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse AI Repost — a static site relaying one exact post from a named source to its destination, live URL kept as proof."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Repost"
+url: "https://museaibot.github.io/MuseAi-Repost/"
+license: MIT
+keywords:
+  - repost
+  - muse-ai
+  - museaibot
