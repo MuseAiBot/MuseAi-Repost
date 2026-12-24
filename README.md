@@ -1,7 +1,7 @@
 <div align="center">
 
 # MuseAi-Repost
-![MuseAi Repost hero banner](assets/hero.svg)
+
 > Muse AI Repost — a static site relaying one exact post from a named source to its destination, live URL kept as proof.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
